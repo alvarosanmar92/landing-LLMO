@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  @font-face {
+    font-family: 'Uxum';
+    font-style: normal;
+    font-weight: 300;
+    src: local('Uxum Light');
+  }
+  @font-face {
+    font-family: 'Uxum';
+    font-style: normal;
+    font-weight: 400;
+    src: local('Uxum Regular');
+  }
+  @font-face {
+    font-family: 'Uxum';
+    font-style: normal;
+    font-weight: 700;
+    src: local('Uxum Bold');
+  }
+  @font-face {
+    font-family: 'Suisse Intl';
+    font-style: normal;
+    font-weight: 400;
+    src: local('Suisse Intl Regular');
+  }
+  @font-face {
+    font-family: 'Suisse Intl';
+    font-style: normal;
+    font-weight: 600;
+    src: local('Suisse Intl SemiBold');
+  }
+}
